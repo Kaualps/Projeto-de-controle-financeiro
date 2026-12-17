@@ -14,7 +14,7 @@ Desenvolver uma aplicação que permita ao usuário controlar suas movimentaçõ
 
 
 
-#Funcionalidades
+# Funcionalidades
 
 Implementadas
 
