@@ -25,3 +25,20 @@ Registro de receitas e despesas.
 Identificação por descrição, valor e categoria.
 
 Consulta das transações cadastradas.
+
+
+
+# Estrutura do Projeto
+controle-financeiro/
+│
+├── main.py
+├── database.py
+├── models.py
+├── financeiro.db
+│
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+└── README.md
