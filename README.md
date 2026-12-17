@@ -40,15 +40,15 @@ Consulta das transações cadastradas.
 
 
 ├── models.py
-├── financeiro.db
-│
 
+
+├── financeiro.db
 
 
 ├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
+  ├── index.html
+  ├── style.css
+  └── script.js
 
 
 │
