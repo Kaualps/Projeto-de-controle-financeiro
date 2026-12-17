@@ -36,9 +36,9 @@ controle-financeiro/
 ├── models.py
 ├── financeiro.db
 │
-├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
+├── frontend/  ├── index.html  ├── style.css  │── script.js
+
+│   
+│  
 │
 └── README.md
