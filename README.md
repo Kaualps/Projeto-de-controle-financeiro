@@ -43,7 +43,7 @@ Consulta das transações cadastradas.
 
 ├── frontend/
 
-├──index.html
+  ├──index.html
   ── style.css
   ── script.js
 
