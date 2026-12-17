@@ -47,6 +47,4 @@ Consulta das transações cadastradas.
   ── script.js
 
 
-│
 └── README.md
-
