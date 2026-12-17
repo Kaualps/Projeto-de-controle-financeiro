@@ -33,18 +33,18 @@ Consulta das transações cadastradas.
 │
 
 
-│
+
 ├── database.py
 │
 
 
-│
+
 ├── models.py
 ├── financeiro.db
 │
 
 
-│
+
 ├── frontend/
 │   ├── index.html
 │   ├── style.css
