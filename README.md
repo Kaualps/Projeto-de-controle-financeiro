@@ -66,7 +66,7 @@ pip install fastapi uvicorn pydantic
 
 Na pasta principal do projeto, execute:
 
-py -3.13 -m uvicorn main:app --reload
+py -3.13 -m  / uvicorn main:app --reload
 
 4. Acessar a aplicação
 
